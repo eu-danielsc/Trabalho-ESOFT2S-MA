@@ -1,8 +1,8 @@
 /*
 ANTES DE INICIAR O PROGRAMA, execute esses passos:
 	1. Abra a aba "Tools" (Ferramentas)
-	2. Clique em "Compiler Options" (Opções do compilador)
-	3. No espaço abaixo do marcador "Add following commands when following the linker" (que deve estar marcado), adicione ao final do texto o comando "-lwinmm" (copie o que está dentro das aspas)
+	2. Clique em "Compiler Options" (Opcoes do compilador)
+	3. No espaco abaixo do marcador "Add following commands when following the linker" (que deve estar marcado), adicione ao final do texto o comando "-lwinmm" (copie o que esta dentro das aspas)
 	4. Clique em "Ok" para confirmar
 */
 
@@ -48,7 +48,7 @@ char arquivo_nivel[TOTAL_NIVEIS][20] = {"faded.wav", "TLT.wav", "in_the_end.wav"
 int dificuldade_nivel[TOTAL_NIVEIS] = {2, 3, 4, 5};
 
 int bpm_nivel[TOTAL_NIVEIS] = {90, 96, 105, 130};                      // batidas por minuto da musica
-int primeira_batida_nivel[TOTAL_NIVEIS] = {230, 1050, 2350, 600};       // momento (ms) em que comeca o compasso 0 dentro da musica
+int primeira_batida_nivel[TOTAL_NIVEIS] = {580, 1050, 1900, 640};       // momento (ms) em que comeca o compasso 0 dentro da musica
 int duracao_nivel[TOTAL_NIVEIS] = {207000, 153000, 214000, 192500};    // duracao (ms) da musica
 int compassos_nivel[TOTAL_NIVEIS] = {76, 62, 86, 103};                 // quantas linhas tem a matriz do nivel
 
