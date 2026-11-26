@@ -1,8 +1,8 @@
 /*
 ANTES DE INICIAR O PROGRAMA, execute esses passos:
 	1. Abra a aba "Tools" (Ferramentas)
-	2. Clique em "Compiler Options" (Opcoes do compilador)
-	3. No espaco abaixo do marcador "Add following commands when following the linker" (que deve estar marcado), adicione ao final do texto o comando "-lwinmm" (copie o que esta dentro das aspas)
+	2. Clique em "Compiler Options" (Opções do compilador)
+	3. No espaço abaixo do marcador "Add following commands when following the linker" (que deve estar marcado), adicione ao final do texto o comando "-lwinmm" (copie o que está dentro das aspas)
 	4. Clique em "Ok" para confirmar
 */
 
@@ -13,10 +13,7 @@ ANTES DE INICIAR O PROGRAMA, execute esses passos:
 #include <time.h>      // clock: marca o tempo da musica
 #include <conio.h>     // _kbhit e _getch: leem uma tecla sem precisar do Enter
 #include <windows.h>   // Sleep, PlaySoundA e a posicao do cursor no terminal
-#define MAX_TITULO          50
 #define MAX_JOGADORES       100
-#define LARGURA_TELA        80   // colunas do terminal
-#define ALTURA_TELA         24   // linhas do terminal
 #define COLUNA_ALVO         10   // coluna da zona de acerto
 #define JANELA_PERFEITO_MS  50   // tolerancia (ms) para acerto perfeito
 #define JANELA_BOM_MS       120  // tolerancia (ms) para acerto bom; acima disso eh erro
@@ -51,7 +48,7 @@ char arquivo_nivel[TOTAL_NIVEIS][20] = {"faded.wav", "TLT.wav", "in_the_end.wav"
 int dificuldade_nivel[TOTAL_NIVEIS] = {2, 3, 4, 5};
 
 int bpm_nivel[TOTAL_NIVEIS] = {90, 96, 105, 130};                      // batidas por minuto da musica
-int primeira_batida_nivel[TOTAL_NIVEIS] = {580, 1050, 1900, 640};       // momento (ms) em que comeca o compasso 0 dentro da musica
+int primeira_batida_nivel[TOTAL_NIVEIS] = {230, 1050, 2350, 600};       // momento (ms) em que comeca o compasso 0 dentro da musica
 int duracao_nivel[TOTAL_NIVEIS] = {207000, 153000, 214000, 192500};    // duracao (ms) da musica
 int compassos_nivel[TOTAL_NIVEIS] = {76, 62, 86, 103};                 // quantas linhas tem a matriz do nivel
 
@@ -139,8 +136,8 @@ char nivel_faded[76][9] = {
     "........"    // 75
 };
 
-// Nivel 2: FNF (96 BPM)
-char nivel_gato[62][9] = {
+// Nivel 2: It's Been So Long - The Living Tombstone (96 BPM)
+char nivel_tlt[62][9] = {
     "........",   //  0  silencio antes da musica
     "....O.X.",   //  1  a musica comeca
     "O...X...",   //  2  introducao
@@ -509,7 +506,7 @@ void JOGO(){
 
             // pega a letra na matriz do nivel escolhido
             if (nivel_escolhido == 0) letra = nivel_faded[c][s];
-            else if (nivel_escolhido == 1) letra = nivel_gato[c][s];
+            else if (nivel_escolhido == 1) letra = nivel_tlt[c][s];
             else if (nivel_escolhido == 2) letra = nivel_in_the_end[c][s];
             else letra = nivel_firestarter[c][s];
 
